@@ -30,7 +30,7 @@
 </head>
 <body>
 <header><h1>vitamin D3</h1><span class="appli">FeschLab3D</span></header>
-<model-viewer id="mv" src="model.glb" alt="vitamin D3"
+<model-viewer camera-orbit="177.2deg 34.8deg 105%" id="mv" src="model.glb" alt="vitamin D3"
   camera-controls interaction-prompt="none"
   auto-rotate auto-rotate-delay="0" rotation-per-second="26deg"
   shadow-intensity="0.35" shadow-softness="1"
@@ -56,7 +56,7 @@
     }
   });
   document.getElementById('reset').addEventListener('click', () => {
-    mv.cameraOrbit = 'auto auto auto'; mv.fieldOfView = 'auto';
+    mv.cameraOrbit = mv.getAttribute('camera-orbit') || 'auto auto auto'; mv.fieldOfView = 'auto';
     if (mv.jumpCameraToGoal) mv.jumpCameraToGoal();
   });
 </script>
