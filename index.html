@@ -16,6 +16,12 @@
     background: rgba(20,18,16,.85); border-bottom: 1px solid rgba(0,0,0,.25); }
   header h1 { margin: 0; font-size: 16px; font-weight: 700; }
   header .appli { color: #d98a52; font-weight: 800; }
+  header { flex-wrap: wrap; row-gap: 6px; }
+  header .accueil { align-self: center; display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px 4px 9px; border: 1px solid rgba(255,255,255,.28); border-radius: 999px; color: #f0ece5; font-size: 13px; font-weight: 700; text-decoration: none; }
+  header .accueil:hover { background: rgba(255,255,255,.12); }
+  header .accueil svg { width: 15px; height: 15px; flex: 0 0 auto; }
+  header .accueil .fleche { opacity: .7; }
+  @media (max-width: 560px) { header .accueil .fleche { display: none; } header .accueil { padding: 4px 8px; } }
   model-viewer { flex: 1; width: 100%; min-height: 0; background: #8c8c8c; --poster-color: transparent; }
   #controls { display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
     padding: 9px 18px; background: rgba(20,18,16,.9); border-top: 1px solid rgba(0,0,0,.25); }
@@ -29,7 +35,7 @@
 </style>
 </head>
 <body>
-<header><h1>vitamin D3</h1><span class="appli">FeschLab3D</span></header>
+<header><a class="accueil" href="https://feschlab3d.com/" title="Retour à l’accueil de FeschLab3D" aria-label="Retour à l’accueil de FeschLab3D"><span class="fleche" aria-hidden="true">←</span><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M8 1.6l5.2 1.9v4.2c0 3.3-2.2 5.8-5.2 6.8-3-1-5.2-3.5-5.2-6.8V3.5z"/><path d="M8 5.1l2 1.15v2.3L8 9.7l-2-1.15v-2.3z"/></svg></a><h1>vitamin D3</h1><span class="appli">FeschLab3D</span></header>
 <model-viewer camera-orbit="177.2deg 34.8deg 105%" id="mv" src="model.glb" alt="vitamin D3"
   camera-controls interaction-prompt="none"
   auto-rotate auto-rotate-delay="0" rotation-per-second="26deg"
